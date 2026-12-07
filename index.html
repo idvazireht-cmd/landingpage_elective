@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="The Vivalavida portfolio of Vida Theriz S. Sitoy. Explore web development, interface design, and featured computer science projects.">
+  <title>Vivalavida — Vida Theriz S. Sitoy</title>
+  <link rel="icon" href="assets/art/logo.png">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+<a class="skip" href="#home">Skip to main content</a>
+<div class="sheet">
+  <header class="masthead paper">
+    <a class="brand" href="#home" aria-label="Vivalavida, Home">
+      <img class="logo" src="assets/art/logo.png" width="78" height="78" fetchpriority="high" alt="">
+      <span class="brand-text"><strong>Vivalavida</strong><small>"Long live life"</small></span>
+    </a>
+    <div class="nav-labels">
+      <span>Home</span><span>About</span><span>Project</span><span>Contact</span>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" tabindex="-1" aria-labelledby="name">
+      <div class="intro">
+        <p class="hello">Mabuhay, I’m</p>
+        <h1 id="name">Vida Theriz S. Sitoy</h1>
+        <p class="roles">Computer Scientist<br>Web Developer<br>Innovator</p>
+        <p class="statement">Developing ideas, solving problems, and building the future.</p>
+        <div class="actions">
+          <span><img src="assets/art/view-projects.png" alt="Featured Projects"></span>
+          <span><img src="assets/art/download-cv.png" alt="Download CV"></span>
+        </div>
+      </div>
+      <div class="gallery" role="region" aria-label="Portfolio artwork" aria-roledescription="carousel">
+        <button class="arrow previous" type="button" aria-label="Previous gallery"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.2"/><path d="M29.4 13.5 Q31 14.3 31 17 V31 Q31 35.7 27.3 34.2 L14.1 26.7 Q10.5 24.5 14 22 L26.5 14 Q28 12.9 29.4 13.5Z"/></svg></button>
+        <div class="gallery-stage" aria-label="Web applications" role="group">
+          <img class="work" src="assets/gallery/web-applications-prototype.png" alt="Web applications: LoveBooth and Scan Queue" data-title="Web applications">
+          <img class="work" src="assets/gallery/interface-designs-prototype.png" alt="Weather, Violet assistant, and colorful mobile app interface designs" data-title="Interface designs" hidden>
+          <img class="work" src="assets/gallery/computer-science-projects-prototype.png" alt="QR Scan attendance tracking and Operating System Odyssey projects" data-title="Computer science projects" hidden>
+        </div>
+        <button class="arrow next" type="button" aria-label="Next gallery"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.2"/><path d="M18.6 13.5 Q17 14.3 17 17 V31 Q17 35.7 20.7 34.2 L33.9 26.7 Q37.5 24.5 34 22 L21.5 14 Q20 12.9 18.6 13.5Z"/></svg></button>
+      </div>
+    </section>
+    <div class="middle paper" id="about" tabindex="-1">
+      <div class="portrait">
+        <img class="badge" src="assets/art/badge.png" alt="Vida’s portrait in a tilted white ID badge with a black lanyard">
+      </div>
+      <section class="bio" aria-labelledby="about-title">
+        <h2 id="about-title"><img class="tape" src="assets/art/about.png" alt="ABOUT ME"></h2>
+        <p>I am a Computer Science student passionate about technology, programming, and innovation. I enjoy solving problems, developing software, and exploring how technology can be used to create practical and meaningful solutions. I am continuously learning and improving my technical abilities to build efficient, innovative, and user-centered digital solutions.</p>
+      </section>
+      <section class="skills" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title"><img class="tape" src="assets/art/skills.png" alt="MY SKILLS"></h2>
+        <h3>TECHNICAL</h3>
+        <ul class="pills">
+          <li>Programming</li><li>Database Management</li><li>Python</li>
+          <li>Software Development</li><li>HTML</li><li>Web Development</li>
+        </ul>
+      </section>
+      <section class="tools" id="tools" aria-labelledby="tools-title">
+        <h2 id="tools-title">TOOLS AND SOFTWARE</h2>
+        <ul class="tool-list">
+          <li><img src="assets/art/figma.png" alt=""><span>Figma</span></li>
+          <li><img src="assets/art/word.png" alt=""><span>MS Word</span></li>
+          <li><img src="assets/art/html.png" alt=""><span>HTML</span></li>
+          <li><img src="assets/art/python.png" alt=""><span>Python</span></li>
+          <li><img src="assets/art/canva.png" alt=""><span>Canva</span></li>
+          <li><img src="assets/art/mysql.png" alt=""><span>MySQL</span></li>
+        </ul>
+      </section>
+    </div>
+    <div class="lower">
+      <section id="projects" tabindex="-1" aria-labelledby="projects-title">
+        <div class="projects-intro">
+          <h2 id="projects-title"><img class="tape" src="assets/art/projects.png" alt="FEATURED PROJECTS"></h2>
+          <p>Coding Ideas into<br>Reality!</p>
+        </div>
+        <article class="project attendance">
+          <img class="laptop" src="assets/art/attendance.png" alt="Event registration and QR attendance tracking interface">
+          <h3>QR SCAN DRIVEN EVENT ATTENDANCE TRACKING</h3>
+          <p>Recognized as the <br>BEST RESEARCH PROJECTS IN<br> Data Structures and Algorithms (ITE 211), Algorithms and Complexity (CS 213), and Discrete Structures 2 (CS 211)</p>
+        </article>
+        <article class="project odyssey">
+          <img class="laptop" src="assets/art/odyssey.png" alt="Screens from the Operating System Odyssey project">
+          <h3>OPERATING SYSTEM ODYSSEY</h3>
+          <p>Recognized as the <br>BEST RESEARCH PROJECTS IN<br> Applied Operating System (CS 221)</p>
+        </article>
+      </section>
+      <section id="contact" tabindex="-1" aria-labelledby="contact-title">
+        <h2 id="contact-title"><img class="tape" src="assets/art/contact.png" alt="CONTACT ME"></h2>
+        <p>Let’s create something!</p>
+        <ul class="contact-list">
+          <li><div class="contact-entry"><img src="assets/art/gmail.png" alt=""><span>vidasitoy11@gmail.com</span></div></li>
+          <li><div class="contact-entry"><img src="assets/art/facebook.png" alt=""><span>Vida Theriz Sitoy</span></div></li>
+          <li><div class="contact-entry"><img src="assets/art/whatsapp.png" alt=""><span>09387114113</span></div></li>
+          <li><div class="contact-entry"><img src="assets/art/instagram.png" alt=""><span>@via3jcee</span></div></li>
+          <li><div class="contact-entry"><img src="assets/art/telegram.png" alt=""><span>09387114113</span></div></li>
+          <li><div class="contact-entry"><img src="assets/art/figma.png" alt=""><span>zireht</span></div></li>
+          <li><div class="contact-entry"><img src="assets/art/github.png" alt=""><span>idvazireht</span></div></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+  <footer class="paper">
+    <span>Vivalavida</span><span class="footer-divider" aria-hidden="true"></span>
+    <span>Computer Science and Web Developer</span>
+    <span class="copyright">@ 2026 Vivalavida. All Right Reserved.</span>
+  </footer>
+</div>
+<div class="sr-only" id="announcement" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
